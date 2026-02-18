@@ -28,7 +28,7 @@ Screenshot in \DevTool\Panel.png showing:
 
 3. Proper Label Association:
    Each form input uses a <label> with a matching "for" attribute,
-   improving screen reader clarity and click usability.
+   improving screen reader clarity.
 
 4. Required Fields:
-   The required attribute ensures form validation and communicates mandatory fields.
+   The required attribute ensures form validation.
